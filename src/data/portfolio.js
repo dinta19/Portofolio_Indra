@@ -22,7 +22,7 @@ export const experience = [
     company: 'PERURI',
     role: text('Quality Assurance Intern', 'Quality Assurance Intern'),
     period: text('Mar 2026 - Jun 2026', 'Mar 2026 - Jun 2026'),
-    current: true,
+    current: false,
     tags: ['Manual Testing', 'Regression Testing', 'Agile / Scrum', 'Automation Testing'],
     details: [
       text('Menguji aplikasi web secara manual atau otomatis dan melalui regression testing untuk memeriksa stabilitas serta kesesuaian fungsi dengan spesifikasi.', 'Perform manual and regression or automation testing on web applications to check stability and functionality against specifications.'),

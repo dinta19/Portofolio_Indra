@@ -11,8 +11,8 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/indra-fata-109920285/',
   location: 'Bekasi, Jawa Barat',
   summary: text(
-    'Saya mendalami Quality Assurance di PERURI melalui pengujian manual, regression testing, dan dokumentasi defect pada aplikasi web. Sebagai mahasiswa Sistem Informasi di Telkom University, saya menghubungkan pemahaman alur bisnis dengan perhatian terhadap detail. Bagi saya, kualitas dibangun melalui pengujian yang terstruktur, komunikasi yang jelas, dan kolaborasi yang baik bersama tim.',
-    'I work in Quality Assurance at PERURI, focusing on manual testing, regression testing, and defect documentation for web applications. As an Information Systems student at Telkom University, I connect business processes with a careful eye for detail. I approach product quality through structured testing, clear communication, and close collaboration with the team.',
+    'Saya mendalami Quality Assurance di PERURI melalui pengujian otomatis, pengujian manual, pengujian regresi, dan dokumentasi defect pada aplikasi web. Sebagai mahasiswa Sistem Informasi di Telkom University, saya menghubungkan pemahaman alur bisnis dengan perhatian terhadap detail. Bagi saya, kualitas dibangun melalui pengujian yang terstruktur, komunikasi yang jelas, dan kolaborasi yang baik bersama tim.',
+    'I work in Quality Assurance at PERURI, focusing on automation testing, manual testing, regression testing, and defect documentation for web applications. As an Information Systems student at Telkom University, I connect business processes with a careful eye for detail. I approach product quality through structured testing, clear communication, and close collaboration with the team.',
   ),
 }
 
@@ -21,11 +21,11 @@ export const experience = [
     id: 'peruri',
     company: 'PERURI',
     role: text('Quality Assurance Intern', 'Quality Assurance Intern'),
-    period: text('Mar 2026 - Sekarang', 'Mar 2026 - Present'),
+    period: text('Mar 2026 - Jun 2026', 'Mar 2026 - Jun 2026'),
     current: true,
-    tags: ['Manual Testing', 'Regression Testing', 'Agile / Scrum'],
+    tags: ['Manual Testing', 'Regression Testing', 'Agile / Scrum', 'Automation Testing'],
     details: [
-      text('Menguji aplikasi web secara manual dan melalui regression testing untuk memeriksa stabilitas serta kesesuaian fungsi dengan spesifikasi.', 'Perform manual and regression testing on web applications to check stability and functionality against specifications.'),
+      text('Menguji aplikasi web secara manual atau otomatis dan melalui regression testing untuk memeriksa stabilitas serta kesesuaian fungsi dengan spesifikasi.', 'Perform manual and regression or automation testing on web applications to check stability and functionality against specifications.'),
       text('Menyusun test scenario, test case, dan dokumentasi defect agar temuan dapat ditelusuri dan ditindaklanjuti.', 'Create test scenarios, test cases, and defect documentation to make findings traceable and actionable.'),
       text('Memvalidasi fitur berdasarkan kebutuhan sistem, alur bisnis, dan acceptance criteria.', 'Validate features against system requirements, business processes, and acceptance criteria.'),
       text('Berkolaborasi dengan developer dan tim proyek dalam siklus Agile/Scrum serta mendukung evaluasi sistem sebelum deployment.', 'Collaborate with developers and project teams within Agile/Scrum cycles and support system evaluation before deployment.'),
@@ -104,6 +104,7 @@ export const skillGroups = [
     items: [
       text('Manual Testing', 'Manual Testing'),
       text('Regression Testing', 'Regression Testing'),
+      text('Automation Testing', 'Automation Testing'),
       text('Functional Testing', 'Functional Testing'),
       text('Smoke Testing', 'Smoke Testing'),
       text('Test Case & Scenario', 'Test Cases & Scenarios'),
@@ -154,7 +155,7 @@ export const education = {
   institution: 'Telkom University',
   degree: text('S1 Sistem Informasi', "Bachelor's Degree in Information Systems"),
   period: text('2023 - Sekarang', '2023 - Present'),
-  gpa: '3.74',
+  gpa: '3.70',
   coursework: [
     text('Sistem Basis Data (MySQL)', 'Database Systems (MySQL)'),
     text('Pengembangan Web', 'Web Development'),
